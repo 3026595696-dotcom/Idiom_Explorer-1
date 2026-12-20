@@ -3,6 +3,7 @@ import json
 import os
 import random
 
+
 # =========================
 # 1. Page Configuration
 # =========================
@@ -13,25 +14,110 @@ st.set_page_config(
     layout="wide"
 )
 
+
 # =========================
 # 2. Load Data
 # =========================
 
+# Get the directory where app.py is located
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Data folder path
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+
 @st.cache_data
 def load_data(filename):
 
-    path = os.path.join("data", filename)
+    path = os.path.join(DATA_DIR, filename)
 
-    with open(path, "r", encoding="utf-8") as file:
-        return json.load(file)
+    # Check whether the file exists
+    if not os.path.isfile(path):
+        st.error(
+            f"Data file not found: {filename}. "
+            "Please check your data folder."
+        )
+        st.stop()
+
+    # Load JSON data
+    try:
+        with open(path, "r", encoding="utf-8") as file:
+            data = json.load(file)
+
+    except json.JSONDecodeError:
+        st.error(
+            f"Invalid JSON format in {filename}. "
+            "Please check the file content."
+        )
+        st.stop()
+
+    except Exception as e:
+        st.error(f"Error loading {filename}: {e}")
+        st.stop()
+
+    # Check data format
+    if not isinstance(data, list):
+        st.error(
+            f"{filename} must contain a JSON list."
+        )
+        st.stop()
+
+    return data
 
 
+# Load expression datasets
 idioms = load_data("idioms.json")
 slang = load_data("slang.json")
 
 
 # =========================
-# 3. Website Header
+# 3. Helper Functions
+# =========================
+
+def get_text(item, key):
+    """
+    Safely get text from a dictionary.
+    """
+
+    return str(item.get(key, ""))
+
+
+def search_expression(item, keyword):
+    """
+    Search expressions by keyword.
+    """
+
+    search_text = " ".join([
+        get_text(item, "expression"),
+        get_text(item, "meaning"),
+        get_text(item, "example"),
+        get_text(item, "background")
+    ])
+
+    return keyword.lower() in search_text.lower()
+
+
+def display_expression(item):
+    """
+    Display expression information.
+    """
+
+    st.markdown(
+        f"**Meaning:** {get_text(item, 'meaning')}"
+    )
+
+    st.markdown(
+        f"**Example:** {get_text(item, 'example')}"
+    )
+
+    st.markdown(
+        f"**Cultural Background:** "
+        f"{get_text(item, 'background')}"
+    )
+
+
+# =========================
+# 4. Website Header
 # =========================
 
 st.title("📚 Idiom Explorer")
@@ -49,7 +135,7 @@ st.divider()
 
 
 # =========================
-# 4. Sidebar
+# 5. Sidebar Navigation
 # =========================
 
 st.sidebar.title("Navigation")
@@ -66,7 +152,7 @@ page = st.sidebar.radio(
 
 
 # =========================
-# 5. Home Page
+# 6. Home Page
 # =========================
 
 if page == "Home":
@@ -81,19 +167,30 @@ if page == "Home":
     col1, col2, col3 = st.columns(3)
 
     with col1:
-        st.metric("Idioms & Proverbs", len(idioms))
+        st.metric(
+            "Idioms & Proverbs",
+            len(idioms)
+        )
 
     with col2:
-        st.metric("Internet Slang", len(slang))
+        st.metric(
+            "Internet Slang",
+            len(slang)
+        )
 
     with col3:
-        st.metric("Languages", 3)
+        st.metric(
+            "Languages",
+            3
+        )
 
     st.divider()
 
     st.subheader("Explore Different Expressions")
 
-    st.write("🌍 Chinese | English | Japanese")
+    st.write(
+        "🌍 Chinese | English | Japanese"
+    )
 
     st.info(
         "Choose a section from the sidebar "
@@ -102,7 +199,7 @@ if page == "Home":
 
 
 # =========================
-# 6. Idioms & Proverbs
+# 7. Idioms & Proverbs
 # =========================
 
 elif page == "Idioms & Proverbs":
@@ -111,7 +208,12 @@ elif page == "Idioms & Proverbs":
 
     language = st.selectbox(
         "Select Language",
-        ["All", "English", "Chinese", "Japanese"]
+        [
+            "All",
+            "English",
+            "Chinese",
+            "Japanese"
+        ]
     )
 
     keyword = st.text_input(
@@ -123,42 +225,49 @@ elif page == "Idioms & Proverbs":
 
     for item in idioms:
 
-        if language != "All" and item["language"] != language:
+        if not isinstance(item, dict):
             continue
 
-        if keyword:
+        # Language filter
+        if (
+            language != "All"
+            and get_text(item, "language") != language
+        ):
+            continue
 
-            search_text = (
-                item["expression"]
-                + item["meaning"]
-                + item["example"]
-                + item["background"]
-            ).lower()
-
-            if keyword.lower() not in search_text:
-                continue
+        # Keyword search
+        if keyword and not search_expression(item, keyword):
+            continue
 
         results.append(item)
 
-    st.write(f"Found {len(results)} expressions.")
+    st.write(
+        f"Found {len(results)} expressions."
+    )
 
-    for item in results:
+    if results:
 
-        with st.expander(
-            f"📖 {item['expression']} | {item['language']}"
-        ):
+        for item in results:
 
-            st.markdown(f"**Meaning:** {item['meaning']}")
+            expression = get_text(item, "expression")
+            lang = get_text(item, "language")
 
-            st.markdown(f"**Example:** {item['example']}")
+            with st.expander(
+                f"📖 {expression} | {lang}"
+            ):
 
-            st.markdown(
-                f"**Cultural Background:** {item['background']}"
-            )
+                display_expression(item)
+
+    else:
+
+        st.info(
+            "No matching expressions found. "
+            "Try another keyword or language."
+        )
 
 
 # =========================
-# 7. Internet Slang
+# 8. Internet Slang
 # =========================
 
 elif page == "Internet Slang":
@@ -167,7 +276,12 @@ elif page == "Internet Slang":
 
     language = st.selectbox(
         "Select Language",
-        ["All", "English", "Chinese", "Japanese"]
+        [
+            "All",
+            "English",
+            "Chinese",
+            "Japanese"
+        ]
     )
 
     keyword = st.text_input(
@@ -179,42 +293,49 @@ elif page == "Internet Slang":
 
     for item in slang:
 
-        if language != "All" and item["language"] != language:
+        if not isinstance(item, dict):
             continue
 
-        if keyword:
+        # Language filter
+        if (
+            language != "All"
+            and get_text(item, "language") != language
+        ):
+            continue
 
-            search_text = (
-                item["expression"]
-                + item["meaning"]
-                + item["example"]
-                + item["background"]
-            ).lower()
-
-            if keyword.lower() not in search_text:
-                continue
+        # Keyword search
+        if keyword and not search_expression(item, keyword):
+            continue
 
         results.append(item)
 
-    st.write(f"Found {len(results)} expressions.")
+    st.write(
+        f"Found {len(results)} expressions."
+    )
 
-    for item in results:
+    if results:
 
-        with st.expander(
-            f"💬 {item['expression']} | {item['language']}"
-        ):
+        for item in results:
 
-            st.markdown(f"**Meaning:** {item['meaning']}")
+            expression = get_text(item, "expression")
+            lang = get_text(item, "language")
 
-            st.markdown(f"**Example:** {item['example']}")
+            with st.expander(
+                f"💬 {expression} | {lang}"
+            ):
 
-            st.markdown(
-                f"**Cultural Background:** {item['background']}"
-            )
+                display_expression(item)
+
+    else:
+
+        st.info(
+            "No matching expressions found. "
+            "Try another keyword or language."
+        )
 
 
 # =========================
-# 8. Daily Expression
+# 9. Daily Expression
 # =========================
 
 elif page == "Daily Expression":
@@ -223,33 +344,51 @@ elif page == "Daily Expression":
 
     all_expressions = idioms + slang
 
-    if st.button("Discover an Expression"):
+    # Remove invalid data entries
+    all_expressions = [
+        item for item in all_expressions
+        if isinstance(item, dict)
+        and item.get("expression")
+    ]
 
-        item = random.choice(all_expressions)
+    if all_expressions:
 
-        st.subheader(item["expression"])
+        if st.button("Discover an Expression"):
 
-        st.write(f"Language: {item['language']}")
+            item = random.choice(all_expressions)
 
-        st.write(f"Meaning: {item['meaning']}")
+            st.subheader(
+                get_text(item, "expression")
+            )
 
-        st.write(f"Example: {item['example']}")
+            st.write(
+                f"**Language:** "
+                f"{get_text(item, 'language')}"
+            )
 
-        st.write(f"Background: {item['background']}")
+            display_expression(item)
+
+        else:
+
+            st.info(
+                "Click the button to discover "
+                "an interesting expression!"
+            )
 
     else:
 
-        st.info(
-            "Click the button to discover an interesting expression!"
+        st.warning(
+            "No expressions available at the moment."
         )
 
 
 # =========================
-# 9. Footer
+# 10. Footer
 # =========================
 
 st.divider()
 
 st.caption(
-    "Idiom Explorer | A Multilingual Exploration of Language and Culture"
+    "Idiom Explorer | "
+    "A Multilingual Exploration of Language and Culture"
 )
