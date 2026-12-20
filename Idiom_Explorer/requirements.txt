@@ -1,0 +1,11 @@
+Expression: Break the ice
+Language: English
+Meaning: To make people feel comfortable.
+Example: He told a joke to break the ice.
+Background: This expression is used to describe starting a conversation.
+
+Expression: 画蛇添足
+Language: Chinese
+Meaning: To add unnecessary details.
+Example: 不要在已经完整的解释中画蛇添足。
+Background: This expression comes from a traditional Chinese story.

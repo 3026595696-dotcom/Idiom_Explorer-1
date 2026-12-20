@@ -1,0 +1,23 @@
+[
+    {
+        "expression": "Break the ice",
+        "language": "English",
+        "meaning": "To make people feel more comfortable in a social situation.",
+        "example": "He told a joke to break the ice at the meeting.",
+        "background": "This expression originally refers to breaking ice to create a passage for ships. It is now commonly used to describe starting a conversation."
+    },
+    {
+        "expression": "画蛇添足",
+        "language": "Chinese",
+        "meaning": "To spoil something by adding unnecessary details.",
+        "example": "Your explanation is clear enough. Don't画蛇添足.",
+        "background": "This expression comes from a traditional Chinese story about a competition to draw a snake."
+    },
+    {
+        "expression": "猿も木から落ちる",
+        "language": "Japanese",
+        "meaning": "Even experts can make mistakes.",
+        "example": "先生も間違えることがあります。猿も木から落ちるですね。",
+        "background": "This Japanese proverb suggests that even people with great skills sometimes make mistakes."
+    }
+]
