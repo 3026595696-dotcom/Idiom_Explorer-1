@@ -19,5 +19,201 @@
         "meaning": "Even experts can make mistakes.",
         "example": "先生も間違えることがあります。猿も木から落ちるですね。",
         "background": "This Japanese proverb suggests that even people with great skills sometimes make mistakes."
+    },
+    {
+        "expression": "Hit the nail on the head",
+        "language": "English",
+        "meaning": "To describe exactly what is causing a situation or to say something completely accurate.",
+        "example": "You hit the nail on the head when you said that communication was the main problem.",
+        "background": "The expression comes from the image of striking a nail accurately with a hammer. It is commonly used when someone makes a correct observation."
+    },
+    {
+        "expression": "Once in a blue moon",
+        "language": "English",
+        "meaning": "Very rarely; not often.",
+        "example": "I only eat fast food once in a blue moon.",
+        "background": "A blue moon is an unusual lunar event. The expression developed to describe something that happens very rarely."
+    },
+    {
+        "expression": "A blessing in disguise",
+        "language": "English",
+        "meaning": "Something that seems bad at first but later turns out to be good.",
+        "example": "Missing that train was a blessing in disguise because I met an old friend at the station.",
+        "background": "The expression suggests that a positive result may be hidden behind an apparently unpleasant event."
+    },
+    {
+        "expression": "Actions speak louder than words",
+        "language": "English",
+        "meaning": "What people do is more important and convincing than what they say.",
+        "example": "He promised to help, but actions speak louder than words.",
+        "background": "This proverb reflects the idea that behavior is a more reliable indication of a person's intentions than promises."
+    },
+    {
+        "expression": "When in Rome, do as the Romans do",
+        "language": "English",
+        "meaning": "When visiting a different place, follow the local customs and ways of behaving.",
+        "example": "I learned to take my shoes off when entering the house. When in Rome, do as the Romans do.",
+        "background": "The saying is associated with adapting to local customs when living in or visiting another culture."
+    },
+    {
+        "expression": "一箭双雕",
+        "language": "Chinese",
+        "meaning": "To achieve two goals with one action; the English equivalent is often 'to kill two birds with one stone.'",
+        "example": "骑自行车上班既能锻炼身体，又能节省交通费，真是一箭双雕。",
+        "background": "The expression literally means 'one arrow, two eagles.' It is used to describe accomplishing two things through a single action."
+    },
+    {
+        "expression": "守株待兔",
+        "language": "Chinese",
+        "meaning": "To wait passively for luck instead of making an effort.",
+        "example": "机会不会自己找上门来，我们不能总是守株待兔。",
+        "background": "The idiom comes from a story in the ancient Chinese text Han Feizi. A farmer stopped working after a rabbit accidentally ran into a tree stump, hoping the same thing would happen again."
+    },
+    {
+        "expression": "亡羊补牢",
+        "language": "Chinese",
+        "meaning": "It is not too late to take action and correct a mistake after a problem has occurred.",
+        "example": "虽然这次考试没考好，但现在开始认真复习还不晚，亡羊补牢，为时未晚。",
+        "background": "The idiom literally means 'mend the sheepfold after losing a sheep.' It comes from a traditional story and emphasizes learning from mistakes."
+    },
+    {
+        "expression": "对牛弹琴",
+        "language": "Chinese",
+        "meaning": "To explain something to someone who cannot understand or appreciate it.",
+        "example": "跟完全不懂音乐的人讨论复杂的乐理，简直是对牛弹琴。",
+        "background": "The idiom literally means 'to play the lute to a cow.' It is traditionally used to describe communication that is not suited to the listener."
+    },
+    {
+        "expression": "石の上にも三年",
+        "language": "Japanese",
+        "meaning": "Perseverance will eventually bring results; even a difficult situation can become manageable if one persists.",
+        "example": "日本語の勉強は大変ですが、石の上にも三年というので、続けてみます。",
+        "background": "The expression literally means 'three years on a stone.' It conveys the traditional value of patience and persistence."
+    },
+    {
+        "expression": "七転び八起き",
+        "language": "Japanese",
+        "meaning": "To fall seven times and get up eight times; to keep trying despite repeated failures.",
+        "example": "何度失敗しても、七転び八起きの精神で挑戦し続けたいです。",
+        "background": "This proverb uses the image of falling and getting up to express resilience and determination."
+    },
+    {
+        "expression": "猫の手も借りたい",
+        "language": "Japanese",
+        "meaning": "To be so busy that one would accept help from anyone, even a cat.",
+        "example": "年末は仕事が多くて、猫の手も借りたいほど忙しいです。",
+        "background": "The expression humorously exaggerates how busy someone is by suggesting that even a cat's help would be welcome."
+    },
+    {
+        "expression": "花より団子",
+        "language": "Japanese",
+        "meaning": "Practical benefits are more important than appearance or beauty; to prefer something useful or enjoyable to something merely decorative.",
+        "example": "彼女は景色を見るより食べることが好きで、まさに花より団子です。",
+        "background": "The expression contrasts viewing cherry blossoms with eating dango, a traditional Japanese sweet. It is often used for someone who prefers practical pleasures."
+    },
+    {
+        "expression": "口が滑る",
+        "language": "Japanese",
+        "meaning": "To let something slip unintentionally; to say something one did not mean to reveal.",
+        "example": "秘密にするつもりだったのに、つい口が滑ってしまいました。",
+        "background": "The expression literally means 'the mouth slips.' It is used when someone accidentally reveals information or says something inappropriate."
+    },
+    {
+        "expression": "The ball is in your court",
+        "language": "English",
+        "meaning": "It is your responsibility to make the next decision or take the next action.",
+        "example": "I've sent you the information you requested, so the ball is in your court now.",
+        "background": "The expression comes from ball games such as tennis, where a player must respond after the ball enters their side of the court."
+    },
+    {
+        "expression": "Bite the bullet",
+        "language": "English",
+        "meaning": "To accept and deal with a difficult or unpleasant situation bravely.",
+        "example": "I was nervous about the interview, but I decided to bite the bullet and go.",
+        "background": "The expression is often linked to the historical practice of giving wounded people a bullet to bite during painful medical treatment, although its exact origin is uncertain."
+    },
+    {
+        "expression": "Burn the midnight oil",
+        "language": "English",
+        "meaning": "To work or study late into the night.",
+        "example": "She burned the midnight oil to finish her research paper.",
+        "background": "Before electric lighting became common, people used oil lamps to work after dark. The phrase now describes staying up late to work."
+    },
+    {
+        "expression": "Get cold feet",
+        "language": "English",
+        "meaning": "To become nervous or lose confidence before doing something important.",
+        "example": "He got cold feet just before the presentation began.",
+        "background": "The phrase uses the image of cold feet to suggest fear or hesitation. It is commonly used before a major decision or event."
+    },
+    {
+        "expression": "Every cloud has a silver lining",
+        "language": "English",
+        "meaning": "There is usually something positive to be found in a difficult or unpleasant situation.",
+        "example": "Losing that job was difficult, but it helped her find a better opportunity. Every cloud has a silver lining.",
+        "background": "The saying comes from the image of sunlight outlining a dark cloud with a bright edge. It expresses optimism in adversity."
+    },
+    {
+        "expression": "塞翁失马，焉知非福",
+        "language": "Chinese",
+        "meaning": "A seemingly unfortunate event may turn out to be a blessing; one should not judge events too quickly.",
+        "example": "虽然这次没有通过面试，但也许能找到更适合自己的工作，真是塞翁失马，焉知非福。",
+        "background": "The expression comes from a story in Huainanzi about an old man whose horse ran away and later returned with another horse. The changing fortunes illustrate that good and bad outcomes are difficult to predict."
+    },
+    {
+        "expression": "画龙点睛",
+        "language": "Chinese",
+        "meaning": "To add the finishing touch that makes something especially effective or complete.",
+        "example": "这句结尾的话为整篇演讲画龙点睛。",
+        "background": "The idiom is associated with a legend about a painter who brought dragons to life by adding their eyes. It now describes a decisive finishing touch."
+    },
+    {
+        "expression": "井底之蛙",
+        "language": "Chinese",
+        "meaning": "A person with a very limited view or understanding of the world.",
+        "example": "多读书、多旅行，才能避免成为井底之蛙。",
+        "background": "The image is of a frog living at the bottom of a well and seeing only a small patch of sky. The idiom criticizes narrow-mindedness."
+    },
+    {
+        "expression": "掩耳盗铃",
+        "language": "Chinese",
+        "meaning": "To deceive oneself by refusing to face an obvious reality.",
+        "example": "明明问题已经出现了，却假装什么都没发生，这无异于掩耳盗铃。",
+        "background": "The idiom comes from a traditional story about a thief who covered his own ears while stealing a bell, believing that this would prevent others from hearing it."
+    },
+    {
+        "expression": "入乡随俗",
+        "language": "Chinese",
+        "meaning": "When entering a new place or community, follow its local customs.",
+        "example": "出国旅行时要尊重当地习惯，做到入乡随俗。",
+        "background": "This expression reflects the importance of adapting to local customs and social practices when visiting or living in another community."
+    },
+    {
+        "expression": "急がば回れ",
+        "language": "Japanese",
+        "meaning": "More haste, less speed; taking a safer or more careful route can be the quickest way in the end.",
+        "example": "近道を探すより、確実な方法で進めましょう。急がば回れです。",
+        "background": "The expression literally suggests taking a detour when in a hurry. It reflects the idea that a reliable route is sometimes better than a risky shortcut."
+    },
+    {
+        "expression": "案ずるより産むが易し",
+        "language": "Japanese",
+        "meaning": "Doing something is often easier than worrying about it beforehand.",
+        "example": "発表の前はとても心配でしたが、案ずるより産むが易しでした。",
+        "background": "The proverb compares the anxiety before childbirth with the experience itself. It is now used more generally to encourage people not to worry excessively before taking action."
+    },
+    {
+        "expression": "知らぬが仏",
+        "language": "Japanese",
+        "meaning": "Ignorance can sometimes be bliss; not knowing about something may spare a person from worry.",
+        "example": "余計なことを知って悩むより、知らぬが仏という場合もあります。",
+        "background": "The expression literally means 'not knowing is Buddha.' It suggests that a person who does not know about an unpleasant matter may remain peaceful."
+    },
+    {
+        "expression": "十人十色",
+        "language": "Japanese",
+        "meaning": "Different people have different preferences, opinions, and ways of doing things.",
+        "example": "好きな音楽は人それぞれです。十人十色ですね。",
+        "background": "The expression literally refers to ten people having ten different colors. It emphasizes individual differences and diversity."
     }
 ]
