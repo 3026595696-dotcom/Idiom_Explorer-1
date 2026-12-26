@@ -40,5 +40,131 @@
         "meaning": "A person, character or group that someone strongly supports or admires.",
         "example": "私の推しはこのアイドルです。",
         "background": "This expression is widely used in Japanese fan culture to refer to one's favorite celebrity or character."
+    }，
+    {
+        "expression": "ghosting",
+        "language": "English",
+        "meaning": "Suddenly ending communication with someone without explanation, especially in online messaging or dating.",
+        "example": "We had been texting every day, but he started ghosting me last week.",
+        "background": "The term became widely used with the growth of online messaging and dating apps. The person seems to disappear from communication like a ghost."
+    },
+    {
+        "expression": "no cap",
+        "language": "English",
+        "meaning": "Honestly; not lying or exaggerating.",
+        "example": "That was the best concert I've ever been to, no cap.",
+        "background": "This informal expression is associated with African American English and hip-hop culture. 'Cap' can mean a lie or exaggeration, while 'no cap' emphasizes sincerity."
+    },
+    {
+        "expression": "low-key",
+        "language": "English",
+        "meaning": "Somewhat, secretly, or without drawing much attention, depending on the context.",
+        "example": "I'm low-key excited about the trip.",
+        "background": "The expression existed before social media but became especially common in informal online communication. Its meaning depends on context and tone."
+    },
+    {
+        "expression": "touch grass",
+        "language": "English",
+        "meaning": "A humorous or critical way to tell someone to take a break from the internet and pay attention to real life.",
+        "example": "You've been arguing online for hours. Maybe it's time to touch grass.",
+        "background": "The phrase spread through online communities and gaming culture. It contrasts spending too much time online with going outdoors."
+    },
+    {
+        "expression": "main character energy",
+        "language": "English",
+        "meaning": "The confidence or attitude of someone who sees themselves as the central character in their own life.",
+        "example": "She walked into the room with main character energy.",
+        "background": "The phrase became popular on social media, where users describe confident, self-directed, or cinematic moments as if they were scenes in a film."
+    },
+    {
+        "expression": "rent-free",
+        "language": "English",
+        "meaning": "Describing someone or something that occupies one's thoughts constantly, often without the person wanting it to.",
+        "example": "That embarrassing moment is still living rent-free in my head.",
+        "background": "The phrase uses the metaphor of occupying a person's mind without paying rent. It is common in humorous online comments."
+    },
+    {
+        "expression": "内卷",
+        "language": "Chinese",
+        "meaning": "Excessive internal competition in which people invest more effort but gain little additional benefit.",
+        "example": "大家都在周末加班，感觉现在的职场竞争越来越内卷了。",
+        "background": "The term originally came from academic discussions of involution and later became widely used online to describe intense competition in education and work."
+    },
+    {
+        "expression": "躺平",
+        "language": "Chinese",
+        "meaning": "A slang term for choosing to reduce competition and expectations, and to live with less pressure.",
+        "example": "面对无休止的比较，他决定暂时躺平，重新安排自己的生活。",
+        "background": "The term spread widely on Chinese social media in the early 2020s. It expresses an attitude toward pressure, competition, consumption, and work."
+    },
+    {
+        "expression": "YYDS",
+        "language": "Chinese",
+        "meaning": "An abbreviation of 永远的神, used to praise someone or something as outstanding or amazing.",
+        "example": "这场比赛太精彩了，运动员们简直是YYDS！",
+        "background": "The abbreviation became popular in online fan communities and livestreaming culture. It is often used as an enthusiastic compliment."
+    },
+    {
+        "expression": "破防",
+        "language": "Chinese",
+        "meaning": "To feel emotionally overwhelmed, touched, upset, or unable to maintain one's emotional composure.",
+        "example": "看到毕业典礼上老师的寄语，我一下子破防了。",
+        "background": "The term originally had uses in gaming to describe a defense being broken. Online users extended it to emotional reactions."
+    },
+    {
+        "expression": "显眼包",
+        "language": "Chinese",
+        "meaning": "A person who attracts attention through amusing, exaggerated, or conspicuous behavior; often used affectionately.",
+        "example": "他每次聚会都特别活跃，真是我们班的显眼包。",
+        "background": "The expression became popular in Chinese online speech. Depending on tone and context, it can be affectionate, teasing, or mildly critical."
+    },
+    {
+        "expression": "松弛感",
+        "language": "Chinese",
+        "meaning": "A relaxed and confident attitude, especially the ability to remain calm without being overly concerned about others' judgments.",
+        "example": "她面对突发情况也很从容，身上有一种自然的松弛感。",
+        "background": "The expression gained attention in lifestyle and social-media discussions about personal boundaries, confidence, and a less stressful way of living."
+    },
+    {
+        "expression": "推し活",
+        "language": "Japanese",
+        "meaning": "Activities undertaken to support and enjoy one's favorite idol, artist, character, or other admired figure.",
+        "example": "週末は友達と一緒にライブに行って、推し活を楽しみました。",
+        "background": "推し refers to a favorite person or character one supports. The term is widely used in Japanese fan culture and includes attending events, buying merchandise, and sharing fan content."
+    },
+    {
+        "expression": "それな",
+        "language": "Japanese",
+        "meaning": "An informal way to say 'Exactly,' 'I know,' or 'That's so true.'",
+        "example": "A：月曜日の朝は起きるのがつらいね。B：それな。",
+        "background": "This casual expression is common in conversations among friends and in online messages. It signals strong agreement."
+    },
+    {
+        "expression": "草",
+        "language": "Japanese",
+        "meaning": "Internet slang meaning 'LOL' or indicating that something is funny.",
+        "example": "その動画、面白すぎて草。",
+        "background": "It comes from 笑う or 笑, used to indicate laughter online. Repeated w characters can look like grass (草), so 草 came to mean laughter."
+    },
+    {
+        "expression": "ぴえん",
+        "language": "Japanese",
+        "meaning": "An informal expression of mild sadness, disappointment, or being moved, often with a cute or playful tone.",
+        "example": "楽しみにしていたイベントが中止になって、ぴえん。",
+        "background": "The expression imitates a crying sound and became popular in Japanese social media and youth culture, often appearing with a crying-face emoji."
+    },
+    {
+        "expression": "沼る",
+        "language": "Japanese",
+        "meaning": "To become deeply absorbed in or obsessed with a person, hobby, series, or interest.",
+        "example": "最初は少し見るつもりだったのに、このアニメにすっかり沼ってしまった。",
+        "background": "沼 literally means a swamp. The slang metaphorically describes being drawn so deeply into an interest that it is difficult to get out."
+    },
+    {
+        "expression": "エモい",
+        "language": "Japanese",
+        "meaning": "Evoking strong emotions or a nostalgic, moving, or atmospheric feeling.",
+        "example": "夕暮れの海と音楽の組み合わせがすごくエモい。",
+        "background": "The term is related to the English word 'emotional' and is widely used in Japanese popular culture and online conversations to describe an evocative feeling."
     }
 ]
